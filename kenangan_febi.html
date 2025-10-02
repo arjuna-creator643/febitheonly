@@ -1,0 +1,51 @@
+<div class="content-wrapper" style="animation: fadeInUp 0.9s ease forwards; opacity:0; transform: translateY(30px);">
+  <div style="max-width: 720px; margin: 0 auto; text-align: center;">
+    <h2 style="color: #d1477a; font-size: 2.3rem; margin-bottom: 28px; letter-spacing: 1px;">
+      <i class="fas fa-images"></i> Pertemuan Kita
+    </h2>
+
+    <div class="slider" style="
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 12px 35px rgba(212, 62, 127, 0.28);
+      margin-bottom: 30px;
+      height: 380px;
+    ">
+      <div class="slides" style="display: flex; transition: transform 0.9s cubic-bezier(0.175, 0.885, 0.32, 1.275); height: 100%;">
+        <div class="slide" style="min-width: 100%; background: url('assets/foto1.jpg') center/cover; display: flex; flex-direction: column; justify-content: flex-end; padding: 25px; color: white; text-shadow: 1px 1px 4px rgba(0,0,0,0.9);">
+          <h3 style="font-size: 1.5rem; margin-bottom: 10px; animation: slideText 1s ease;">Awal Pertemuan</h3>
+          <p style="font-size: 1.15rem; animation: slideText 1s ease 0.2s both;">Disaat inilah awal pertama diriku merasa nyaman, walau hanya sebatas ketikan.</p>
+        </div>
+        <div class="slide" style="min-width: 100%; background: url('assets/foto2.jpg') center/cover; display: flex; flex-direction: column; justify-content: flex-end; padding: 25px; color: white; text-shadow: 1px 1px 4px rgba(0,0,0,0.9);">
+          <h3 style="font-size: 1.5rem; margin-bottom: 10px; animation: slideText 1s ease;">Pertemuan Pertama Mengenalmu</h3>
+          <p style="font-size: 1.15rem; animation: slideText 1s ease 0.2s both;">Cerita kecil, tawa lepas, dan langkah yang selaras.</p>
+        </div>
+        <div class="slide" style="min-width: 100%; background: url('assets/foto3.jpg') center/cover; display: flex; flex-direction: column; justify-content: flex-end; padding: 25px; color: white; text-shadow: 1px 1px 4px rgba(0,0,0,0.9);">
+          <h3 style="font-size: 1.5rem; margin-bottom: 10px; animation: slideText 1s ease;">Foto Favorit</h3>
+          <p style="font-size: 1.15rem; animation: slideText 1s ease 0.2s both;">Bahkan paras wajahmu membuat hari hari terasa indah.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots" style="display: flex; justify-content: center; gap: 14px; margin-top: 20px;">
+      <span class="dot active" data-index="0" style="width: 14px; height: 14px; border-radius: 50%; background: #d1477a; cursor: pointer; transition: all 0.3s;"></span>
+      <span class="dot" data-index="1" style="width: 14px; height: 14px; border-radius: 50%; background: #ff9ec0; cursor: pointer; transition: all 0.3s;"></span>
+      <span class="dot" data-index="2" style="width: 14px; height: 14px; border-radius: 50%; background: #ff9ec0; cursor: pointer; transition: all 0.3s;"></span>
+    </div>
+  </div>
+</div>
+
+<style>
+  @keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slideText {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .dot:hover {
+    transform: scale(1.2);
+    background: #d1477a !important;
+  }
+</style>
